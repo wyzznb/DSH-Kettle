@@ -1,0 +1,19 @@
+# 依赖与构建产物
+node_modules/
+dist/
+*.tmp
+*.bak
+
+# 日志与系统文件
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 本地环境与个人文件
+.env
+.env.*
+*.local
+*.private
+sample/*-edited.ktr
+sample/*-edited.kjb

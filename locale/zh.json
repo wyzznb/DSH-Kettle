@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Kettle 转换工作台",
+    "description": "在右侧栏打开、编辑、校验并插件内试跑 Kettle 的 .ktr / .kjb 文件，可生成测试数据。",
+    "detail": "docs/DETAIL.md"
+  }
+}

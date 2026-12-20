@@ -1,0 +1,3 @@
+- insert:
+    - id: dsh-kettle
+      name: '@local/dsh-kettle'

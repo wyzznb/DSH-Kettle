@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Kettle conversion studio",
+    "description": "Open, edit, validate and test Kettle .ktr / .kjb files in the right sidebar, with generated test data.",
+    "detail": "docs/DETAIL.md"
+  }
+}
